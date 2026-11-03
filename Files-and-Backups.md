@@ -14,7 +14,7 @@ In the Files app, press **Ctrl+H** to show hidden folders (the ones starting wit
 | `screenshots` | Pictures taken in the game with **F2** |
 | `resourcepacks`, `shaderpacks` | Resource packs and shaders you add |
 | `mods` | Mods for a Fabric profile that uses the shared folder |
-| `profiles/fabric-<version>/` | Fabric profiles made by the Minecraft Mods app: their own `mods`, `saves`, settings and more |
+| `profiles/fabric-<version>/` | Fabric profiles made by the MC Mods app: their own `mods`, `saves`, settings and more |
 | `logs/latest.log` | What happened the last time the game ran (useful for [[Troubleshooting]]) |
 
 ## Back up your worlds

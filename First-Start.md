@@ -5,7 +5,7 @@
 Open the app grid and search for *minecraft*. There are two apps:
 
 - **Minecraft**: the launcher. This is the one you play from.
-- **Minecraft Mods**: sets up mods. You only need it for [[Mods]].
+- **MC Mods**: sets up mods. You only need it for [[Mods]].
 
 Right-click **Minecraft** and choose *Add to Favorites* to keep it in the dock.
 

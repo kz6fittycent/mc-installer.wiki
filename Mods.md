@@ -1,10 +1,10 @@
 # Mods
 
-Minecraft can't load mods on its own: it needs a **mod loader**. Putting `.jar` files in the `mods` folder does nothing until one is installed. From 15.0 the snap includes a **Minecraft Mods** app that installs the [Fabric](https://fabricmc.net) loader for you, with no Java or installer download needed. From 16.2 it also finds and installs mods and resource packs from [Modrinth](https://modrinth.com), and imports Modrinth modpacks.
+Minecraft can't load mods on its own: it needs a **mod loader**. Putting `.jar` files in the `mods` folder does nothing until one is installed. From 15.0 the snap includes a mods app, **MC Mods**, that installs the [Fabric](https://fabricmc.net) loader for you, with no Java or installer download needed. From 16.2 it also finds and installs mods and resource packs from [Modrinth](https://modrinth.com), and imports Modrinth modpacks.
 
-![The Minecraft Mods app](https://raw.githubusercontent.com/kz6fittycent/mc-installer/master/docs/screenshots/mods-app.png)
+![The MC Mods app](https://raw.githubusercontent.com/kz6fittycent/mc-installer/master/docs/screenshots/mods-app.png)
 
-It has three tabs: **Fabric**, **Mods** and **Resource Packs**. It can also [upgrade a profile and its mods](#upgrade-to-a-new-minecraft-version) to a new Minecraft version. Open it from the app grid (**Minecraft Mods**), or right-click the **Minecraft** icon and choose **Set Up Mods**. In a terminal it's `mc-installer.mods`.
+It has three tabs: **Fabric**, **Mods** and **Resource Packs**. It can also [upgrade a profile and its mods](#upgrade-to-a-new-minecraft-version) to a new Minecraft version. Open it from the app grid (**MC Mods**; it was called *Minecraft Mods* before 16.3), or right-click the **Minecraft** icon and choose **Set Up Mods**. In a terminal it's `mc-installer.mods`.
 
 ![Right-click the Minecraft icon for Set Up Mods](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/app-menu-set-up-mods.png)
 

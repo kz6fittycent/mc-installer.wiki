@@ -4,7 +4,7 @@ Three things update, all by themselves:
 
 | What | How it updates |
 | --- | --- |
-| **The snap** (this installer, and the Minecraft Mods app) | Snaps update automatically in the background, a few times a day. |
+| **The snap** (this installer, and the MC Mods app) | Snaps update automatically in the background, a few times a day. |
 | **The Minecraft launcher** | Each time you open Minecraft, the snap checks for a newer launcher and downloads it (the window from [[First Start]]). |
 | **Minecraft** | *Latest release* always starts the newest version. Installations you made for a particular version stay on that version. |
 
