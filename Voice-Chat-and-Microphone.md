@@ -4,15 +4,21 @@ Minecraft itself doesn't use a microphone, but voice chat mods such as [Simple V
 
 ## Turn the microphone on
 
-In a terminal, once:
+**In Settings:** open **Settings › Apps › Minecraft** and switch on **Record audio**. If it asks for your password, enter it.
+
+![Settings › Apps › Minecraft, with the Record audio switch](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/settings-apps-record-audio.png)
+
+**Or in a terminal**, once:
 
 ```
 sudo snap connect mc-installer:audio-record
 ```
 
-Restart Minecraft afterwards.
+Either way, restart Minecraft afterwards.
 
 ## Turn it off again
+
+Switch **Record audio** off in the same place, or run:
 
 ```
 sudo snap disconnect mc-installer:audio-record
