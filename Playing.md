@@ -4,6 +4,10 @@
 
 Next to the **Play** button is the version picker. *Latest release* is the newest Minecraft, and it updates by itself. You'll also see any profiles you've made, such as a [[Fabric|Mods]] one.
 
+![The version picker, open](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/launcher-version-menu.png)
+
+On a modded profile the launcher shows a note: *This installation has been modified and might not support the latest player safety features.* That's expected for Fabric and nothing to worry about.
+
 To play an older Minecraft, for example to match a server, open **Installations** at the top and press **New installation**.
 
 Give it a name, choose the **Version**, and press **Create**. It then shows in the version picker.

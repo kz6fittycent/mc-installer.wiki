@@ -8,9 +8,13 @@ You need:
 
 ## From App Center (Ubuntu)
 
-1. Open **App Center** and search for `mc-installer`.
+1. Open **App Center** and search for `minecraft`. Choose **Minecraft Installer** by James Tigert.
 
-2. Choose **Minecraft Installer** and press **Install**. Type your password if asked.
+   ![App Center search results](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/appcenter-search.png)
+
+2. Press **Install** and type your password if asked. Once it's installed, the button says **Open**.
+
+   ![The Minecraft Installer page in App Center](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/appcenter-page.png)
 
 The same page is on the web at [snapcraft.io/mc-installer](https://snapcraft.io/mc-installer).
 

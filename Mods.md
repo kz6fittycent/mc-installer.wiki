@@ -6,6 +6,8 @@ Minecraft can't load mods on its own: it needs a **mod loader**. Putting `.jar` 
 
 Open it from the app grid (**Minecraft Mods**), or right-click the **Minecraft** icon and choose **Set Up Mods**. In a terminal it's `mc-installer.mods`.
 
+![Right-click the Minecraft icon for Set Up Mods](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/app-menu-set-up-mods.png)
+
 ## Install Fabric
 
 1. **Close the Minecraft launcher.** It rewrites its list of profiles when it closes, which would undo the change. While it's open, the app says so and the button waits.
@@ -33,6 +35,8 @@ Under **Your Fabric profiles**, press **Open mods folder** and put the mod `.jar
 
 - a **Fabric** mod (Forge, NeoForge and Quilt mods don't work with Fabric)
 - made for **the same Minecraft version** as the profile
+
+![A mods folder with Fabric API, Iris, Library Ferret and Sodium](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/files-mods-folder.png)
 
 Download mods only from sites you trust, such as [Modrinth](https://modrinth.com). A mod is a program, and it can do anything you can do on your computer.
 
