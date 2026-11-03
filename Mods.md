@@ -1,10 +1,10 @@
 # Mods
 
-Minecraft can't load mods on its own: it needs a **mod loader**. Putting `.jar` files in the `mods` folder does nothing until one is installed. From 15.0 the snap includes a **Minecraft Mods** app that installs the [Fabric](https://fabricmc.net) loader for you, with no Java or installer download needed.
+Minecraft can't load mods on its own: it needs a **mod loader**. Putting `.jar` files in the `mods` folder does nothing until one is installed. From 15.0 the snap includes a **Minecraft Mods** app that installs the [Fabric](https://fabricmc.net) loader for you, with no Java or installer download needed. From 16.2 it also finds and installs mods and resource packs from [Modrinth](https://modrinth.com), and imports Modrinth modpacks.
 
 ![The Minecraft Mods app](https://raw.githubusercontent.com/kz6fittycent/mc-installer/master/docs/screenshots/mods-app.png)
 
-Open it from the app grid (**Minecraft Mods**), or right-click the **Minecraft** icon and choose **Set Up Mods**. In a terminal it's `mc-installer.mods`.
+It has three tabs: **Fabric**, **Mods** and **Resource Packs**. It can also [upgrade a profile and its mods](#upgrade-to-a-new-minecraft-version) to a new Minecraft version. Open it from the app grid (**Minecraft Mods**), or right-click the **Minecraft** icon and choose **Set Up Mods**. In a terminal it's `mc-installer.mods`.
 
 ![Right-click the Minecraft icon for Set Up Mods](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/app-menu-set-up-mods.png)
 
@@ -29,9 +29,38 @@ The title screen says it's modded, in the bottom-left corner.
 
 The app finds every Fabric profile in the launcher, including ones made with Fabric's own installer, and lists them under **Your Fabric profiles** with their mods. When you choose a version that already has one, the button says **Update Fabric**: it updates that profile's Fabric loader (and Fabric API, if switched on) and keeps its name, its mods folder, your other mods and your worlds.
 
+## Upgrade to a new Minecraft version
+
+When a new Minecraft comes out, don't install Fabric for it from scratch: move your profile, mods and all.
+
+1. Close the Minecraft launcher.
+2. Under **Your Fabric profiles**, press **Upgrade…** on the profile.
+3. Pick the Minecraft version and press **Check Mods**.
+4. The app shows what will happen: which mods get a build for the new version, any mods they now need, which resource packs are updated, and which mods can't come along yet. Press **Upgrade**.
+
+![Move “Fabric 26.2” to 26.3?](https://raw.githubusercontent.com/kz6fittycent/mc-installer/master/docs/screenshots/mods-app-upgrade.png)
+
+The profile keeps its game folder, worlds and settings, and is renamed (for example *Fabric 26.2* becomes *Fabric 26.3*). Everything replaced, and every mod that has no build for the new version yet (or that isn't on Modrinth), goes to a `backup-<old version>-<date>` folder next to `mods`. When the missing mods catch up, install them on the **Mods** tab.
+
+Worlds opened in a newer Minecraft can't be opened in the older one again, so copy any world you care about first.
+
+To update all the mods in a profile without changing Minecraft version, pick the profile's own version, marked *just update the mods*.
+
 ## Add mods
 
-Under **Your Fabric profiles**, press **Open mods folder** and put the mod `.jar` files there. Each mod must be:
+Open the **Mods** tab.
+
+![Searching Modrinth for mods](https://raw.githubusercontent.com/kz6fittycent/mc-installer/master/docs/screenshots/mods-app-search.png)
+
+1. Under **Install into**, pick the Fabric profile (it says which Minecraft version it's for).
+2. Type in the search box. With nothing typed, the most downloaded mods show.
+3. Press **Install** next to a mod.
+
+Only Fabric mods that have a build for that profile's Minecraft version, and that run on the player's side, are shown, so whatever you find will load. If a mod needs other mods (Sodium Extra needs Sodium, say), they're installed with it. Pressing **Install** on a mod you already have updates it.
+
+**Installed**, further down, lists every mod in the profile by name, including ones you put there yourself, with a button to remove each. **Open folder** opens the profile's `mods` folder.
+
+Everything comes from Modrinth's own servers and is checked against Modrinth's checksum before it's used. You can still put mod `.jar` files in the folder by hand. Each must be:
 
 - a **Fabric** mod (Forge, NeoForge and Quilt mods don't work with Fabric)
 - made for **the same Minecraft version** as the profile
@@ -39,6 +68,28 @@ Under **Your Fabric profiles**, press **Open mods folder** and put the mod `.jar
 ![A mods folder with Fabric API, Iris, Library Ferret and Sodium](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/files-mods-folder.png)
 
 Download mods only from sites you trust, such as [Modrinth](https://modrinth.com). A mod is a program, and it can do anything you can do on your computer.
+
+## Resource packs
+
+Resource packs change how the game looks and sounds (textures, animations, sounds). They don't need Fabric. Open the **Resource Packs** tab.
+
+![Searching Modrinth for resource packs](https://raw.githubusercontent.com/kz6fittycent/mc-installer/master/docs/screenshots/mods-app-resourcepacks.png)
+
+1. Under **Install into**, pick **Minecraft (no mods)** for the normal game, or a Fabric profile.
+2. Search, and press **Install**.
+3. In the game, open **Options › Resource Packs** and move the pack to the right-hand side to turn it on.
+
+Remove packs from the **Installed** list, the same as mods.
+
+## Modpacks
+
+A modpack is a set of mods (and their settings) that someone put together, often for a server. The app imports Modrinth modpacks: `.mrpack` files from [Modrinth](https://modrinth.com/modpacks) or a server owner.
+
+1. Close the Minecraft launcher.
+2. On the **Fabric** tab, press **Import a Modpack…** and choose the `.mrpack` file.
+3. In the launcher, pick the pack's profile (it has the pack's name) and press Play.
+
+The pack gets its own profile and game folder, `~/snap/mc-installer/current/.minecraft/profiles/pack-<name>/`, with the Fabric version it asks for. To update it, import the newer `.mrpack` of the same pack: mods it no longer has are removed, and your worlds and anything you added stay. Only Fabric packs whose files are all on Modrinth are supported.
 
 ### One folder per version
 
@@ -52,20 +103,26 @@ Some mods only run on the server, and you don't need anything. Others add new bl
 
 ![Connection Lost: registry entries unknown, libraryferret](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/game-connection-lost.png)
 
+If the server owner gives you a modpack (`.mrpack`), [import it](#modpacks) and you're done. Otherwise:
+
 1. Ask the server owner for the Minecraft version and the list of mods players need. (Servers run with [Minecraft Server Installer](https://github.com/kz6fittycent/mc-server-installer/wiki/Mods) show it on their Mods screen as *players need it too*.)
 2. Install Fabric for that version, as above.
-3. Download each mod for that version from Modrinth and put it in the profile's mods folder.
+3. On the **Mods** tab, search for each mod and install it.
 4. Start the Fabric profile and join the server.
 
 ## If something goes wrong
 
-![Close the Minecraft launcher before installing](https://raw.githubusercontent.com/kz6fittycent/mc-installer/master/docs/screenshots/mods-app-launcher-open.png)
+![Close the Minecraft launcher to install Fabric or a modpack](https://raw.githubusercontent.com/kz6fittycent/mc-installer/master/docs/screenshots/mods-app-launcher-open.png)
 
 | You see | What to do |
 | --- | --- |
-| *Close the Minecraft launcher before installing* | Quit the launcher (and the game) and wait a moment. The button comes back by itself. |
+| *Close the Minecraft launcher to install Fabric or a modpack* | Quit the launcher (and the game) and wait a moment. The buttons come back by themselves. Mods and resource packs can be installed while it's open; they take effect next time the game starts. |
 | *Open Minecraft once and sign in first* | The launcher hasn't been set up yet. Open Minecraft, sign in, close it, then try again. |
-| *Couldn't reach …* | Check the internet connection. The app needs `meta.fabricmc.net` and `modrinth.com`. |
+| *Couldn't reach …* | Check the internet connection. The app needs `meta.fabricmc.net`, `modrinth.com` and `piston-meta.mojang.com`. |
+| *There's no Fabric version of this mod for Minecraft …* | The mod hasn't been updated for that version yet. Pick a profile for an older Minecraft version, or wait: mods usually catch up within days or weeks. |
+| *… needs …, which has no Fabric version …* | A mod it needs hasn't caught up yet, as above. |
+| *Only Fabric modpacks are supported* | The pack is for Forge, NeoForge or Quilt. Look for a Fabric version of the pack. |
+| A resource pack doesn't show in the game | Check that you installed it into the profile you're playing, then turn it on in **Options › Resource Packs**. |
 | There's no Fabric profile in the launcher | Make sure the launcher was closed while you installed, then install again. |
 | Minecraft shows an *Incompatible mods* screen | It names the mod. Remove that mod, or get the build made for the profile's Minecraft version. Some mods also need other mods: the screen says which. |
 | Minecraft closes straight after starting | Open the profile's `logs/latest.log` (next to its `mods` folder). The last lines usually name the mod at fault. |
