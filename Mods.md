@@ -17,7 +17,9 @@ Open it from your app menu (**Minecraft Mods**), from the right-click menu of th
 
 The launcher now has a **Fabric** profile for that version, for example *Fabric 26.2*. Choose it next to the Play button and press Play. The first start takes a little longer while the launcher downloads Fabric's files.
 
-Running the app again for the same version updates Fabric and keeps your mods. If you already had a profile called *Fabric 26.2* (from Fabric's own installer, say), the new one is called *Fabric 26.2 (Mods app)*, and the old one is left alone.
+### Already have Fabric?
+
+The app finds every Fabric profile in the launcher, including ones made with Fabric's own installer, and lists them under **Your Fabric profiles** with their mods. When you choose a version that already has one, the button says **Update Fabric**: it updates that profile's Fabric loader (and Fabric API, if switched on) and keeps its name, its mods folder, your other mods and your worlds.
 
 ## Add mods
 
@@ -30,7 +32,7 @@ Download mods only from sites you trust, such as [Modrinth](https://modrinth.com
 
 ### One folder per version
 
-Each Fabric profile has its own game folder, `~/snap/mc-installer/current/.minecraft/profiles/fabric-<version>/`, with its own `mods`, settings and worlds. Mods for one Minecraft version never load on another, and your normal (unmodded) Minecraft keeps its own worlds.
+A Fabric profile the app makes has its own game folder, `~/snap/mc-installer/current/.minecraft/profiles/fabric-<version>/`, with its own `mods`, settings and worlds. (A profile made with Fabric's own installer usually shares the normal `.minecraft/mods` folder instead; **Open mods folder** always opens the right one.) Mods for one Minecraft version never load on another, and your normal (unmodded) Minecraft keeps its own worlds.
 
 To play a world from your normal Minecraft with mods, copy its folder from `~/snap/mc-installer/current/.minecraft/saves/` into the profile's `saves` folder. Make a copy rather than moving it: some mods change worlds in ways that can't be undone.
 
