@@ -10,10 +10,6 @@ In a terminal, once:
 sudo snap connect mc-installer:audio-record
 ```
 
-Or in **Settings > Apps > Minecraft**, switch on **Microphone**.
-
-![Minecraft's permissions in Settings](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/settings-app-permissions.png)
-
 Restart Minecraft afterwards.
 
 ## Turn it off again

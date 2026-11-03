@@ -2,13 +2,11 @@
 
 ## Add the server
 
-On the title screen choose **Multiplayer**. The first time, Minecraft shows a short warning about online play: press **Proceed**.
+On the title screen choose **Multiplayer**. Servers you've added are listed, and below them any worlds someone on your network has opened to LAN.
 
-![The Multiplayer server list](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/game-multiplayer.png)
+![The Multiplayer list, showing a world opened to LAN](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/game-multiplayer.png)
 
 Press **Add Server**, type a name you'll recognise and the **Server Address** the owner gave you, then **Done**.
-
-![Adding a server](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/game-add-server.png)
 
 The address is a name like `play.example.com` or a number like `192.168.1.23`. If the owner gave you a port too, add it after a colon: `192.168.1.23:25566`. Without one, Minecraft uses the usual port, 25565.
 

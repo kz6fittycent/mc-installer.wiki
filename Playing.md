@@ -4,31 +4,29 @@
 
 Next to the **Play** button is the version picker. *Latest release* is the newest Minecraft, and it updates by itself. You'll also see any profiles you've made, such as a [[Fabric|Mods]] one.
 
-![The version picker, open](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/launcher-version-menu.png)
-
 To play an older Minecraft, for example to match a server, open **Installations** at the top and press **New installation**.
 
-![The Installations tab](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/launcher-installations.png)
-
 Give it a name, choose the **Version**, and press **Create**. It then shows in the version picker.
-
-![A new installation, choosing its version](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/launcher-new-installation.png)
 
 ## Start the game
 
 Press **Play**. A few seconds later Minecraft's title screen opens.
 
-![The Minecraft title screen](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/game-title.png)
+![The Minecraft title screen. This one runs Fabric, so it says Modded in the corner.](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/game-title.png)
 
 - **Singleplayer**: your own worlds, on this computer
 - **Multiplayer**: servers. See [[Playing on a Server]].
 - **Options**: graphics, sound, controls and more
+
+![Options](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/game-options.png)
 
 ## Make a world
 
 Choose **Singleplayer**, then **Create New World**. Name it, pick a game mode (*Survival*, *Creative* or *Hardcore*) and press **Create New World**.
 
 ![Creating a new world](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/game-create-world.png)
+
+![Playing](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/game-in-world.png)
 
 Worlds are saved automatically. Press **Esc** in the game and choose **Save and Quit to Title** when you're done. To back them up, see [[Files and Backups]].
 

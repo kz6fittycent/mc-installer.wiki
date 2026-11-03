@@ -6,8 +6,6 @@ Minecraft can't load mods on its own: it needs a **mod loader**. Putting `.jar` 
 
 Open it from the app grid (**Minecraft Mods**), or right-click the **Minecraft** icon and choose **Set Up Mods**. In a terminal it's `mc-installer.mods`.
 
-![Right-click Minecraft for Set Up Mods](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/app-menu-set-up-mods.png)
-
 ## Install Fabric
 
 1. **Close the Minecraft launcher.** It rewrites its list of profiles when it closes, which would undo the change. While it's open, the app says so and the button waits.
@@ -23,7 +21,7 @@ The launcher now has a **Fabric** profile for that version, for example *Fabric 
 
 The title screen says it's modded, in the bottom-left corner.
 
-![The title screen with Fabric](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/game-fabric-title.png)
+![The title screen with Fabric: Minecraft 26.2 (Modded)](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/game-title.png)
 
 ### Already have Fabric?
 
@@ -36,8 +34,6 @@ Under **Your Fabric profiles**, press **Open mods folder** and put the mod `.jar
 - a **Fabric** mod (Forge, NeoForge and Quilt mods don't work with Fabric)
 - made for **the same Minecraft version** as the profile
 
-![A Fabric profile's mods folder](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/files-mods-folder.png)
-
 Download mods only from sites you trust, such as [Modrinth](https://modrinth.com). A mod is a program, and it can do anything you can do on your computer.
 
 ### One folder per version
@@ -48,7 +44,9 @@ To play a world from your normal Minecraft with mods, copy its folder from `~/sn
 
 ## Joining a server that has mods
 
-Some mods only run on the server, and you don't need anything. Others add new blocks, items or creatures, and every player needs them too. If you're missing one, the server disconnects you with **Connection Lost**, often mentioning *registry entries* and the name of a mod.
+Some mods only run on the server, and you don't need anything. Others add new blocks, items or creatures, and every player needs them too. If you're missing one, the server disconnects you with **Connection Lost**, often mentioning *registry entries* and the name of a mod (here, *libraryferret*).
+
+![Connection Lost: registry entries unknown, libraryferret](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/game-connection-lost.png)
 
 1. Ask the server owner for the Minecraft version and the list of mods players need. (Servers run with [Minecraft Server Installer](https://github.com/kz6fittycent/mc-server-installer/wiki/Mods) show it on their Mods screen as *players need it too*.)
 2. Install Fabric for that version, as above.
@@ -65,9 +63,7 @@ Some mods only run on the server, and you don't need anything. Others add new bl
 | *Open Minecraft once and sign in first* | The launcher hasn't been set up yet. Open Minecraft, sign in, close it, then try again. |
 | *Couldn't reach …* | Check the internet connection. The app needs `meta.fabricmc.net` and `modrinth.com`. |
 | There's no Fabric profile in the launcher | Make sure the launcher was closed while you installed, then install again. |
-| Minecraft shows an *Incompatible mods* screen (below) | It names the mod. Remove that mod, or get the build made for the profile's Minecraft version. Some mods also need other mods: the screen says which. |
+| Minecraft shows an *Incompatible mods* screen | It names the mod. Remove that mod, or get the build made for the profile's Minecraft version. Some mods also need other mods: the screen says which. |
 | Minecraft closes straight after starting | Open the profile's `logs/latest.log` (next to its `mods` folder). The last lines usually name the mod at fault. |
-
-![Fabric's Incompatible mods screen](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/game-mods-incompatible.png)
 
 Still stuck? Open an [issue](https://github.com/kz6fittycent/mc-installer/issues) and attach `logs/latest.log`.

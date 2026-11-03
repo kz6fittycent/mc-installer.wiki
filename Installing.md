@@ -10,11 +10,7 @@ You need:
 
 1. Open **App Center** and search for `mc-installer`.
 
-   ![App Center search results for mc-installer](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/appcenter-search.png)
-
 2. Choose **Minecraft Installer** and press **Install**. Type your password if asked.
-
-   ![The Minecraft Installer page in App Center](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/appcenter-page.png)
 
 The same page is on the web at [snapcraft.io/mc-installer](https://snapcraft.io/mc-installer).
 
