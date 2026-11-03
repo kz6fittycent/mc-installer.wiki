@@ -1,18 +1,30 @@
 # Minecraft Installer
 
-A snap that installs the official **Minecraft: Java Edition** launcher on Linux and keeps it up to date. Minecraft itself isn't included: the launcher downloads it when you sign in with your Microsoft account.
+Play **Minecraft: Java Edition** on Linux. This snap installs the official Minecraft launcher and keeps it up to date, and from 15.0 it can set up mods for you too.
 
-Install it with `sudo snap install mc-installer`, then open **Minecraft** from your app menu.
+![The Minecraft launcher, ready to play](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/launcher-home.png)
 
-## Pages
+Minecraft itself isn't included: you sign in with the Microsoft account you bought Minecraft with, and the launcher downloads the game.
 
-- [[Mods]]: install Fabric and add mods, including for servers that need them
+## New here? Start at the top
 
-## Good to know
+1. [[Installing]]: get the snap from App Center or a terminal
+2. [[First Start]]: open it and sign in
+3. [[Playing]]: choose a version, make a world
+4. [[Playing on a Server]]: join friends, family or a public server
+5. [[Mods]]: install Fabric and add mods, including ones a server needs
+6. [[Voice Chat and Microphone]]
 
-- Your game files are in `~/snap/mc-installer/current/.minecraft/` (worlds are in `saves`, screenshots in `screenshots`).
-- **Voice chat mods** need the microphone, which isn't connected automatically. Run this once: `sudo snap connect mc-installer:audio-record`
-- Found a problem? Open an [issue](https://github.com/kz6fittycent/mc-installer/issues).
+## Later on
+
+- [[Updates]]: how the snap, the launcher and Minecraft stay up to date
+- [[Files and Backups]]: where your worlds are, and keeping a copy
+- [[Troubleshooting]]
+- [[Uninstalling]]
+
+## Help
+
+Something not working? Check [[Troubleshooting]], then open an [issue](https://github.com/kz6fittycent/mc-installer/issues).
 
 If you like what I'm doing, please consider supporting me on [Patreon](https://www.patreon.com/kz6fittycent).
 
