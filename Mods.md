@@ -91,6 +91,12 @@ A modpack is a set of mods (and their settings) that someone put together, often
 
 The pack gets its own profile and game folder, `~/snap/mc-installer/current/.minecraft/profiles/pack-<name>/`, with the Fabric version it asks for. To update it, import the newer `.mrpack` of the same pack: mods it no longer has are removed, and your worlds and anything you added stay. Only Fabric packs whose files are all on Modrinth are supported.
 
+**Your resource packs, settings, worlds and saved servers don't show up in the new profile at first**, because it has its own folder. Nothing was deleted: they're still in your usual profile. To use your resource packs there too, copy them over, then turn on the one you want under *Options → Resource Packs*:
+
+```
+cp -a ~/snap/mc-installer/current/.minecraft/resourcepacks/. ~/snap/mc-installer/current/.minecraft/profiles/pack-<name>/resourcepacks/
+```
+
 ### One folder per version
 
 A Fabric profile the app makes has its own game folder, `~/snap/mc-installer/current/.minecraft/profiles/fabric-<version>/`, with its own `mods`, settings and worlds. (A profile made with Fabric's own installer usually shares the normal `.minecraft/mods` folder instead; **Open mods folder** always opens the right one.) Mods for one Minecraft version never load on another, and your normal (unmodded) Minecraft keeps its own worlds.
