@@ -23,7 +23,7 @@
 | You see | What to do |
 | --- | --- |
 | *Incompatible version* or *Outdated client/server* | Play the server's Minecraft version: see [[Playing on a Server]]. |
-| **Connection Lost** mentioning *registry entries*, or a mod | The server needs a mod you don't have: see [[Mods]], *Joining a server that has mods*. |
+| **Connection Lost** mentioning *registry entries*, or a mod | The server needs a mod you don't have, or a newer version of one. Open MC Mods: from 17.1 it offers to fix it. More in [[Mods]], *Joining a server that has mods*. |
 | *Can't connect to server* | Check the address, and that the server is running. At home, both computers must be on the same network. |
 
 ## Mods

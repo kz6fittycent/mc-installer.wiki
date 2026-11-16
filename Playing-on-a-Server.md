@@ -22,7 +22,7 @@ Some servers need you to have the same mods. Without them you're disconnected st
 
 ![Connection Lost because a mod is missing](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/game-connection-lost.png)
 
-To fix it, set up Fabric for the server's Minecraft version and add the mods the owner says players need. [[Mods]] walks through it, under *Joining a server that has mods*.
+To fix it, set up Fabric for the server's Minecraft version and add the mods the owner says players need. After a failed join, MC Mods (from 17.1) offers to install or update them for you. [[Mods]] walks through it, under *Joining a server that has mods*.
 
 ## Run your own server
 

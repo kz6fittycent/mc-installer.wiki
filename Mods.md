@@ -109,6 +109,17 @@ Some mods only run on the server, and you don't need anything. Others add new bl
 
 ![Connection Lost: registry entries unknown, libraryferret](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/game-connection-lost.png)
 
+**From 17.1, MC Mods can fix this for you.** After you've been disconnected, open MC Mods (or switch back to it if it's already open). It reads the game's log, works out which mods the server has that your profile is missing or has an older version of, and asks:
+
+![Couldn't join: Update Waystones](https://raw.githubusercontent.com/kz6fittycent/mc-installer/master/docs/screenshots/mods-app-join.png)
+
+Press **Update Mods** (or **Install Mods**), then quit Minecraft, start it again and join. A few things to know:
+
+- Minecraft's message doesn't say which *version* of a mod the server has, so you get the newest one for your Minecraft version. That's what servers normally run. If you still can't join, the server may have an older one: ask whoever runs it.
+- It asks once for each failed join. **Not Now** means it won't ask about that one again, but it will if you're disconnected again.
+- It only looks at the last few days, and only at Fabric profiles.
+- Sometimes a mod's name in the game doesn't match its name on Modrinth, and it can't be found. The dialog says which one: ask the server owner, or search for it on the **Mods** tab.
+
 If the server owner gives you a modpack (`.mrpack`), [import it](#modpacks) and you're done. Otherwise:
 
 1. Ask the server owner for the Minecraft version and the list of mods players need. (Servers run with [Minecraft Server Installer](https://github.com/kz6fittycent/mc-server-installer/wiki/Mods) show it on their Mods screen as *players need it too*.)
@@ -131,6 +142,7 @@ If the server owner gives you a modpack (`.mrpack`), [import it](#modpacks) and 
 | A resource pack doesn't show in the game | Check that you installed it into the profile you're playing, then turn it on in **Options › Resource Packs**. |
 | There's no Fabric profile in the launcher | Make sure the launcher was closed while you installed, then install again. |
 | Minecraft shows an *Incompatible mods* screen | It names the mod. Remove that mod, or get the build made for the profile's Minecraft version. Some mods also need other mods: the screen says which. |
+| *Not found on Modrinth: …* when fixing a failed join | The mod's name in the game isn't its name on Modrinth. Ask the server owner which mod it is, then install it on the **Mods** tab. |
 | Minecraft closes straight after starting | Open the profile's `logs/latest.log` (next to its `mods` folder). The last lines usually name the mod at fault. |
 
 Still stuck? Open an [issue](https://github.com/kz6fittycent/mc-installer/issues) and attach `logs/latest.log`.
