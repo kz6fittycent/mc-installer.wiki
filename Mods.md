@@ -81,6 +81,16 @@ Resource packs change how the game looks and sounds (textures, animations, sound
 
 Remove packs from the **Installed** list, the same as mods.
 
+### Packs from other websites (like PureBDcraft)
+
+Some packs aren't on Modrinth. PureBDcraft, for example, is only on [bdcraft.net](https://bdcraft.net/downloads/purebdcraft-minecraft/).
+
+1. Download the pack from its own website. Pick the version made for the Minecraft version you play (PureBDcraft's files end in `MC263` for 26.3, and so on).
+2. In MC Mods, open **Resource Packs**, pick the profile under **Install into**, and press **Install from a File…**.
+3. Pick the `.zip` you downloaded (it opens in your Downloads folder), then turn the pack on in **Options › Resource Packs**.
+
+Installing a pack with the same file name again replaces it. If the app says the pack is *inside a folder*, the zip has an extra folder around the pack, so Minecraft wouldn't see it: look for the download that is the pack itself.
+
 ## Modpacks
 
 A modpack is a set of mods (and their settings) that someone put together, often for a server. The app imports Modrinth modpacks: `.mrpack` files from [Modrinth](https://modrinth.com/modpacks) or a server owner.
@@ -139,7 +149,7 @@ If the server owner gives you a modpack (`.mrpack`), [import it](#modpacks) and 
 | *There's no Fabric version of this mod for Minecraft …* | The mod hasn't been updated for that version yet. Pick a profile for an older Minecraft version, or wait: mods usually catch up within days or weeks. |
 | *… needs …, which has no Fabric version …* | A mod it needs hasn't caught up yet, as above. |
 | *Only Fabric modpacks are supported* | The pack is for Forge, NeoForge or Quilt. Look for a Fabric version of the pack. |
-| A resource pack doesn't show in the game | Check that you installed it into the profile you're playing, then turn it on in **Options › Resource Packs**. |
+| A resource pack doesn't show in the game | Check that you installed it into the profile you're playing, then turn it on in **Options › Resource Packs**. A pack made for an older Minecraft version may be shown as incompatible or turned off: get the one for your version. |
 | There's no Fabric profile in the launcher | Make sure the launcher was closed while you installed, then install again. |
 | Minecraft shows an *Incompatible mods* screen | It names the mod. Remove that mod, or get the build made for the profile's Minecraft version. Some mods also need other mods: the screen says which. |
 | *Not found on Modrinth: …* when fixing a failed join | The mod's name in the game isn't its name on Modrinth. Ask the server owner which mod it is, then install it on the **Mods** tab. |
