@@ -14,9 +14,11 @@ To update the snap straight away:
 sudo snap refresh mc-installer
 ```
 
+Close Minecraft first. If it says *has running apps* although nothing is open, see [[Troubleshooting]].
+
 ## Mods after a Minecraft update
 
-Mods are made for one Minecraft version. Your Fabric profiles stay on their version, so a Minecraft update doesn't break them. When you want to move to a newer version, wait until your mods have a build for it, then set up Fabric for the new version in [[Mods]] and add the new builds there.
+Mods are made for one Minecraft version. Your Fabric profiles stay on their version, so a Minecraft update doesn't break them. When you want to move to a newer version, open MC Mods and press **Upgrade…** on the profile: it shows which of your mods have a build for the new version before it changes anything. See [[Mods]].
 
 ## Try new versions early
 

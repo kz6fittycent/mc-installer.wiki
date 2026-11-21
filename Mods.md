@@ -73,10 +73,10 @@ Download mods only from sites you trust, such as [Modrinth](https://modrinth.com
 
 Resource packs change how the game looks and sounds (textures, animations, sounds). They don't need Fabric. Open the **Resource Packs** tab.
 
-![Searching Modrinth for resource packs](https://raw.githubusercontent.com/kz6fittycent/mc-installer/master/docs/screenshots/mods-app-resourcepacks.png)
+![Searching Modrinth for resource packs](https://raw.githubusercontent.com/wiki/kz6fittycent/mc-installer/images/mods-app-resourcepacks.png)
 
 1. Under **Install into**, pick **Minecraft (no mods)** for the normal game, or a Fabric profile.
-2. Search, and press **Install**.
+2. Search under **Find on Modrinth**, and press **Install**.
 3. In the game, open **Options › Resource Packs** and move the pack to the right-hand side to turn it on.
 
 Remove packs from the **Installed** list, the same as mods.
